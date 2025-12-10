@@ -1,0 +1,114 @@
+body {
+    /* Fondo de imagen que se mantiene fijo al hacer scroll */
+    background-image: url('img/Fondo.jpg'); 
+    background-size: cover; /* Cubre todo el body */
+    background-attachment: fixed; /* Hace que la imagen sea estática al hacer scroll */
+    background-repeat: no-repeat;
+    background-position: center center;
+    /* Color de respaldo si la imagen no carga */
+    background-color: #FFFBEA;
+    /* Ajuste para que el footer se quede al final si el contenido es corto */
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex-grow: 1; /* Permite que el contenido principal ocupe el espacio */
+    padding-top: 56px; /* Ajuste para evitar que el contenido quede detrás del navbar fijo */
+}
+
+/* Para mejorar la visibilidad del carrusel si la imagen de fondo es muy fuerte */
+.carousel-section {
+    position: relative;
+    /* Ajusta la altura de las imágenes del carrusel */
+    max-height: 450px; 
+    overflow: hidden;
+}
+
+.carousel-img {
+    height: 450px; /* Altura fija para todas las imágenes del carrusel */
+    object-fit: cover; /* Asegura que la imagen cubra el área sin distorsionarse */
+}
+
+/* Estilo para los elementos del Grid System (Sección Bronco Jeans de Index) */
+#grid-system {
+    /* Fondo con transparencia o color sólido para que el contenido sea legible sobre la imagen de fondo */
+    background-color: rgb(255, 255, 240); 
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.custom-col {
+    /* Estilo adicional para las cajas de las columnas */
+    height: 100%;
+    transition: transform 0.3s;
+}
+
+.custom-col:hover {
+    transform: translateY(-5px);
+}
+
+/* --- Nuevos estilos para Botones de Bronco Jeans (Amarillo Brillante) --- */
+.btn-bronco {
+    /* Un amarillo vibrante, similar al oro o mostaza brillante */
+    --bs-btn-color: #000; 
+    --bs-btn-bg: #FFD700; /* Color primario: Amarillo Oro */
+    --bs-btn-border-color: #FFD700;
+    --bs-btn-hover-color: #000;
+    --bs-btn-hover-bg: #FFEB3B; 
+    --bs-btn-hover-border-color: #FFEB3B;
+    --bs-btn-focus-shadow-rgb: 255, 215, 0; 
+    --bs-btn-active-color: #000;
+    --bs-btn-active-bg: #FFEB3B;
+    --bs-btn-active-border-color: #FFEB3B;
+}
+
+.btn-bronco:hover {
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); 
+}
+
+
+/* --- PERSONALIZACIÓN DE COMPONENTES ACTIVOS A AMARILLO (Lo que pediste) --- */
+
+/* 1. List Group Item Activo (Pestañas de Nosotros.html) */
+.list-group-item.active {
+    z-index: 2;
+    color: #000; /* Texto negro */
+    background-color: #FFD700; /* Fondo amarillo brillante */
+    border-color: #FFD700;
+}
+
+/* 2. Acordeón Header Activo/Expandido (Preguntas Frecuentes) */
+.accordion-button:not(.collapsed) {
+    color: #000; /* Texto negro */
+    background-color: #FFD700; /* Fondo amarillo brillante */
+    border-color: #FFD700;
+    box-shadow: none; /* Quitamos la sombra azul por defecto */
+}
+
+/* Ajuste del color del ícono (flecha) del acordeón cuando está abierto */
+.accordion-button:not(.collapsed)::after {
+    filter: invert(100%); /* Invierte el color de la flecha a negro para que contraste con el fondo amarillo */
+}
+
+/* Ajuste del Nav-link activo en la pestaña de Tienda */
+.nav-tabs .nav-link.active {
+    color: #000 !important; /* Texto negro */
+    background-color: #FFD700 !important; /* Fondo amarillo */
+    border-color: #FFD700 #FFD700 #fff !important; /* Borde inferior blanco para que parezca cortado */
+}
+
+.text-primary {
+    color: #000000 !important; /* Usamos negro fuerte */
+}
+
+.text-success {
+    color: #1a7d3c !important; /* Mantenemos un verde oscuro o cambiamos a un marrón si se desea */
+}
+.main-content-box {
+    background-color: #FFFBEA;
+    border-radius: 10px;
+    padding: 30px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.15);
+}

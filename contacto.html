@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto - Bronco Jeans</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <link rel="shortcut icon" href="img/logotipo.png" type="image/x-icon">    
+    <link rel="stylesheet" href="estilos.css"> 
+    
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+</head>
+<body>
+
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top"> 
+            <div class="container-fluid">
+                <a class="navbar-brand" href="index.html">
+                    <img src="img/logo.png" alt="Logo Bronco" width="200" height="50" class="d-inline-block align-text-top">
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html">Inicio</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="nosotros.html">Nosotros</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="tiendas.html">Tienda</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="contacto.html">Contacto</a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                Más
+                            </a>
+                            <ul class="dropdown-menu dropdown-menu-dark" aria-labelledby="navbarDropdown">
+                                <li><a class="dropdown-item" href="blog.html">Blog</a></li>
+                                <li><a class="dropdown-item" href="noticias.html">Noticias</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+    
+    <main class="py-5">
+        <div class="container mt-5 main-content-box">
+            
+            <h1 class="display-4 fw-bold text-center mb-5">Contáctanos</h1>
+            
+            <div class="row g-5">
+                
+                <div class="col-lg-6">
+                    <h2 class="mb-4">Envíanos un Mensaje</h2>
+
+                    <div class="alert alert-info alert-dismissible fade show" role="alert">
+                      <i class="bi bi-info-circle-fill me-2"></i> ¡Atención! Usa este formulario para consultas no urgentes.
+                      <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+                    </div>
+
+                    <form>
+                        <div class="mb-3">
+                            <label for="nombre" class="form-label">Nombre Completo</label>
+                            <input type="text" class="form-control" id="nombre" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="email" class="form-label">Correo Electrónico</label>
+                            <input type="email" class="form-control" id="email" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="motivo" class="form-label">Motivo de la Consulta</label>
+                            <select class="form-select" id="motivo" required>
+                                <option selected disabled value="">Selecciona un motivo</option>
+                                <option>Consulta de producto</option>
+                                <option>Seguimiento de pedido</option>
+                                <option>Sugerencia / Queja</option>
+                            </select>
+                        </div>
+                        <div class="mb-3">
+                            <label for="archivo" class="form-label">Adjuntar documentos (opcional)</label>
+                            <input class="form-control" type="file" id="archivo">
+                        </div>
+                        
+                        <div class="mb-3">
+                            <label class="form-label">Califica tu experiencia de navegación (1-5)</label>
+                            <div id="rating-stars" class="text-warning" style="cursor: pointer;">
+                                <i class="bi bi-star star" data-value="1"></i>
+                                <i class="bi bi-star star" data-value="2"></i>
+                                <i class="bi bi-star star" data-value="3"></i>
+                                <i class="bi bi-star star" data-value="4"></i>
+                                <i class="bi bi-star star" data-value="5"></i>
+                                <input type="hidden" name="rating" id="rating-value" value="0">
+                            </div>
+                        </div>
+                        <div class="form-check mb-4">
+                            <input class="form-check-input" type="checkbox" value="" id="terminos" required>
+                            <label class="form-check-label small" for="terminos">
+                                Confirmo que he leído la <a href="#" data-bs-toggle="popover" data-bs-placement="top" data-bs-content="La privacidad es importante. Nunca compartiremos tus datos." title="Política de Privacidad">política de privacidad</a>.
+                            </label>
+                        </div>
+                        
+                        <button type="button" class="btn btn-bronco w-100" data-bs-toggle="modal" data-bs-target="#confirmacionModal">
+                            <i class="bi bi-send-fill me-2"></i> Enviar Mensaje
+                        </button>
+                    </form>
+                </div>
+                
+                <div class="col-lg-6">
+                    <h2 class="mb-4">Horarios y Ubicación</h2>
+                    
+                    <div class="card mb-4 shadow-sm">
+                        <div class="card-header bg-dark text-white">
+                            <i class="bi bi-clock-fill me-2"></i> Horario de Atención
+                        </div>
+                        <div class="card-body">
+                            <p class="card-text small text-muted">Detalle de disponibilidad de nuestro equipo de soporte.</p>
+                            <table class="table table-sm table-striped">
+                                <thead>
+                                    <tr>
+                                        <th>Día</th>
+                                        <th>Horario (Zona Horaria GMT-5)</th>
+                                        <th>Estado</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>Lunes - Viernes</td>
+                                        <td>10:00 - 20:00</td>
+                                        <td class="text-success fw-bold">Abierto</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Sábado</td>
+                                        <td data-bs-toggle="tooltip" data-bs-placement="top" title="Horario reducido">10:00 - 20:00</td>
+                                        <td class="text-warning fw-bold">Medio día</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Domingo</td>
+                                        <td>Cerrado</td>
+                                        <td class="text-danger">Cerrado</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                    
+                    <h4 class="mt-4 mb-3"><i class="bi bi-geo-alt-fill me-2"></i> Nuestra Tienda Principal</h4>
+                    <p class="small text-muted">Dirección de la Tienda (Por favor, reemplaza este texto).</p>
+                    
+                    <div class="ratio ratio-16x9">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3901.663830776218!2d-77.0160008233526!3d-12.066635288171833!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9105c89e8afcb3f7%3A0x5827f961eaf9141!2sBRONCO!5e0!3m2!1ses-419!2spe!4v1765343531734!5m2!1ses-419!2spe" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </main>
+    
+    <div class="modal fade" id="confirmacionModal" tabindex="-1" aria-labelledby="confirmacionModalLabel" aria-hidden="true">
+      <div class="modal-dialog">
+        <div class="modal-content">
+          <div class="modal-header bg-success text-white">
+            <h5 class="modal-title" id="confirmacionModalLabel"><i class="bi bi-check-circle-fill me-2"></i> ¡Éxito!</h5>
+            <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body">
+            Tu mensaje ha sido recibido. Te responderemos a la brevedad.
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-bronco" data-bs-dismiss="modal">Aceptar</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <footer class="bg-dark text-white py-3 mt-auto">
+        <div class="container text-center">
+            <div class="row align-items-center">
+                <div class="col-md-6 text-md-start">
+                    <p class="mb-0">Evaluación Integral ISIL 2025</p>
+                    <small class="text-muted">Curso de Diseño y Desarrollo Web</small>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <a href="#" class="text-white mx-2"><i class="bi bi-instagram"></i></a>
+                    <a href="#" class="text-white mx-2"><i class="bi bi-youtube"></i></a>
+                    <a href="#" class="text-white mx-2"><i class="bi bi-tiktok"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+
+    <script>
+        // Inicialización de Tooltips y Popovers
+        var tooltipTriggerList = [].slice.call(document.querySelectorAll('[data-bs-toggle="tooltip"]'))
+        var tooltipList = tooltipTriggerList.map(function (tooltipTriggerEl) {
+          return new bootstrap.Tooltip(tooltipTriggerEl)
+        })
+        
+        var popoverTriggerList = [].slice.call(document.querySelectorAll('[data-bs-toggle="popover"]'))
+        var popoverList = popoverTriggerList.map(function (popoverTriggerEl) {
+          return new bootstrap.Popover(popoverTriggerEl)
+        })
+        
+        // LÓGICA JAVASCRIPT PARA LA CALIFICACIÓN FUNCIONAL
+        const starContainer = document.getElementById('rating-stars');
+        const stars = starContainer.querySelectorAll('.star');
+        const ratingValueInput = document.getElementById('rating-value');
+        
+        stars.forEach(star => {
+            // Manejador de clic: establece la calificación
+            star.addEventListener('click', function() {
+                const value = parseInt(this.getAttribute('data-value'));
+                ratingValueInput.value = value;
+                updateStars(value);
+            });
+            
+            // Efecto Hover: resalta las estrellas al pasar el ratón
+            star.addEventListener('mouseover', function() {
+                const hoverValue = parseInt(this.getAttribute('data-value'));
+                highlightStars(hoverValue);
+            });
+            
+            // Regresar al estado guardado al salir del contenedor
+            starContainer.addEventListener('mouseout', function() {
+                updateStars(parseInt(ratingValueInput.value));
+            });
+        });
+
+        // Función para cambiar el estado de las estrellas (llenas/vacías) durante el hover
+        function highlightStars(value) {
+            stars.forEach(star => {
+                const starValue = parseInt(star.getAttribute('data-value'));
+                if (starValue <= value) {
+                    star.classList.replace('bi-star', 'bi-star-fill');
+                } else {
+                    star.classList.replace('bi-star-fill', 'bi-star');
+                }
+            });
+        }
+        
+        // Función para actualizar las estrellas al hacer clic (estado fijo)
+        function updateStars(value) {
+            stars.forEach(star => {
+                const starValue = parseInt(star.getAttribute('data-value'));
+                // Asegura que todas las estrellas vuelvan al estado correcto (llenas o vacías)
+                if (starValue <= value) {
+                    star.classList.remove('bi-star');
+                    star.classList.add('bi-star-fill');
+                } else {
+                    star.classList.remove('bi-star-fill');
+                    star.classList.add('bi-star');
+                }
+            });
+        }
+        
+        // Inicializar el estado de las estrellas a 0 al cargar la página (si no hay valor preestablecido)
+        updateStars(parseInt(ratingValueInput.value));
+        
+    </script>
+</body>
+</html>

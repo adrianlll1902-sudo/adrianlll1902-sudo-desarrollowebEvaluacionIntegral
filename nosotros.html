@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nosotros - Bronco Jeans</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <link rel="shortcut icon" href="img/logotipo.png" type="image/x-icon">
+    <link rel="stylesheet" href="estilos.css"> 
+    
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+</head>
+<body data-bs-spy="scroll" data-bs-target="#sidebar-tabs" data-bs-smooth-scroll="true" class="scrollspy-example" tabindex="0">
+
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top"> 
+            <div class="container-fluid">
+                <a class="navbar-brand" href="index.html">
+                    <img src="img/logo.png" alt="Logo Bronco" width="200" height="50" class="d-inline-block align-text-top">
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html">Inicio</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="nosotros.html">Nosotros</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="tiendas.html">Tienda</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="contacto.html">Contacto</a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                Más
+                            </a>
+                            <ul class="dropdown-menu dropdown-menu-dark" aria-labelledby="navbarDropdown">
+                                <li><a class="dropdown-item" href="blog.html">Blog</a></li>
+                                <li><a class="dropdown-item" href="noticias.html">Noticias</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+    
+    <main class="py-5">
+        <div class="container mt-5 main-content-box">
+            <h1 class="display-4 fw-bold text-center mb-5">Nuestra Organización</h1>
+            
+            <section id="organizacion" class="row">
+                <div class="col-md-3">
+                    <div id="sidebar-tabs" class="list-group sticky-top" style="top: 80px;">
+                        <a class="list-group-item list-group-item-action active" id="historia-tab" data-bs-toggle="list" href="#historia" role="tab" aria-controls="historia">Historia</a>
+                        <a class="list-group-item list-group-item-action" id="vision-tab" data-bs-toggle="list" href="#vision" role="tab" aria-controls="vision">Visión</a>
+                        <a class="list-group-item list-group-item-action" id="filosofia-tab" data-bs-toggle="list" href="#filosofia" role="tab" aria-controls="filosofia">Filosofía</a>
+                        
+                        <div class="mt-3">
+                            <button class="btn btn-bronco w-100" type="button" data-bs-toggle="collapse" data-bs-target="#info-adicional" aria-expanded="false" aria-controls="info-adicional">
+                                Curiosidades
+                            </button>
+                            <div class="collapse mt-2" id="info-adicional">
+                                <div class="card card-body small bg-light">
+                                    <p class="mb-1">Una pequeña curiosidad sobre nosotros es...</p>
+                                    <p>¡¡¡Que nos posicionamos fuertemente en el mercado peruano desde hace décadas como un símbolo de resistencia y durabilidad!!!</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-9">
+                    <div class="tab-content">
+                        
+                        <div class="tab-pane fade show active" id="historia" role="tabpanel" aria-labelledby="historia-tab">
+                            <h2 class="mb-3" id="historia-scroll">Historia</h2>
+                            <p>Nuestra empresa fue fundada con los principios del año 1971. Desde entonces producimos ropa de excelente calidad y totalmente peruano.</p>
+                            <p>En bronco no solo nos centramos a fabrican jeans, sino que buscamos construir una historia de moda y resistencia, ofreciendo prendas que perduran en el tiempo. Buscando que nuestros clientes tengan una menor preocupacion de que sus prendas terminen dañadas, y que siempre lleven la comodidad.</p>
+                            
+                        </div>
+                        
+                        <div class="tab-pane fade" id="vision" role="tabpanel" aria-labelledby="vision-tab">
+                            <h2 class="mb-3" id="vision-scroll">Visión</h2>
+                            <p>Ser la marca de denim y casual wear líder en el mercado peruano, reconocida por su innovación, calidad sostenible y su compromiso con la moda que empodera a nuestros clientes.</p>
+                            <p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                            <p>Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo.</p>
+                        </div>
+                        
+                        <div class="tab-pane fade" id="filosofia" role="tabpanel" aria-labelledby="filosofia-tab">
+                            <h2 class="mb-3" id="filosofia-scroll">Legado y experiencia</h2>
+                            <p>Con más de cinco décadas en el mercado, hemos construido una historia basada en esfuerzo y dedicación, creando una fuerte identidad en el sector de la moda.</p>
+                            <ul>
+                                <li>Calidad: Uso de materiales 100% peruanos y procesos de producción responsables.</li>
+                                <li>Confort: Diseños pensados para el día a día sin sacrificar la durabilidad.</li>
+                                <li>Estilo: Creación de prendas que reflejan las últimas tendencias y son atemporales.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <hr class="my-5">
+
+            <section id="faq" class="py-4">
+                <h2 class="text-center mb-4">Preguntas Frecuentes (Acordeón)</h2>
+                <div class="accordion" id="accordionExample">
+                    
+                    <div class="accordion-item">
+                        <h2 class="accordion-header" id="headingOne">
+                            <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+                                <i class="bi bi-question-circle-fill me-2 text-dark"></i> ¿Qué tipos de denim ofrece Bronco Jeans?
+                            </button>
+                        </h2>
+                        <div id="collapseOne" class="accordion-collapse collapse show" aria-labelledby="headingOne" data-bs-parent="#accordionExample">
+                            <div class="accordion-body">
+                                Ofrecemos una amplia gama que incluye Stretch, Selvedge y Raw Denim, todos con diferentes cortes como Skinny, Slim y Relaxed fit.
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="accordion-item">
+                        <h2 class="accordion-header" id="headingTwo">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                                <i class="bi bi-gear-fill me-2 text-success"></i> ¿Cómo puedo realizar un pedido online?
+                            </button>
+                        </h2>
+                        <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo" data-bs-parent="#accordionExample">
+                            <div class="accordion-body">
+                                Puedes hacer tu pedido directamente desde la sección <a href="tienda.html" class="text-success fw-bold">Tienda</a> de nuestra web. Elige tus productos, añádelos al carrito y completa el proceso en el checkout.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <h2 class="accordion-header" id="headingThree">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                                <i class="bi bi-truck me-2 text-danger"></i> ¿Cuál es el tiempo de entrega?
+                            </button>
+                        </h2>
+                        <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree" data-bs-parent="#accordionExample">
+                            <div class="accordion-body">
+                                El tiempo de entrega estándar es de 3 a 5 días hábiles dentro de Lima Metropolitana y de 5 a 10 días para provincias. Ofrecemos recojo en tienda gratuito.
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+
+        </div>
+    </main>
+    
+    <footer class="bg-dark text-white py-3 mt-auto">
+        <div class="container text-center">
+            <div class="row align-items-center">
+                <div class="col-md-6 text-md-start">
+                    <p class="mb-0"> Evaluación Integral ISIL 2025</p>
+                    <small class="text-muted">Curso de Diseño y Desarrollo Web</small>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <a href="#" class="text-white mx-2"><i class="bi bi-instagram"></i></a>
+                    <a href="#" class="text-white mx-2"><i class="bi bi-youtube"></i></a>
+                    <a href="#" class="text-white mx-2"><i class="bi bi-tiktok"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+
+</body>
+</html>
